@@ -127,7 +127,7 @@ Blender (Placeable version), Yes there is 2 blenders. One you can place, and the
 
 Knife
 
-Topaz Handle
+Topaz Handle (End game item basically for crafting end game stuff in my mod)
 
 Time Staff(Only in the 1.9+ versions, will fast forward time when right clicked in your hand. Day to Night, and vice versa. 1.12+ Has a new GUI  Screen with menus)
 
