@@ -49,33 +49,39 @@ Purple Glowstone
 
 Red Glowstone
 
+Lignite Ore (Spawns between Y level 1 & 32)
+
 Reinforced Obsidian
 
 Ruby Block
 
-Ruby Ore
+Ruby Ore (Spawns between Y level 1 & 32)
 
 Sapphire Block
 
-Sapphire Ore
+Sapphire Ore (Spawns between Y level 1 & 48)
 
 Topaz Block
 
-Topaz Ore 
+Topaz Ore (Spawns between Y level 1 & 16)
 
-Nether Coal Ore
+Lemon Bush (Spawns between Y level 60 & 90)
 
-Nether Diamond Ore
+Orange Bush (Spawns between Y level 60 & 90)
 
-Nether Emerald Ore
+Nether Coal Ore (Spawns between Y level 30 & 145)
 
-Nether Gold Ore
+Nether Diamond Ore (Spawns between Y level 30 & 75)
 
-Nether Iron Ore
+Nether Emerald Ore (Spawns between Y level 30 & 45)
 
-Nether Lapis Ore
+Nether Gold Ore (Spawns between Y level 30 & 85)
 
-Nether Redstone Ore
+Nether Iron Ore (Spawns between Y level 30 & 135)
+
+Nether Lapis Ore (Spawns between Y level 30 & 77)
+
+Nether Redstone Ore (Spawns between Y level 30 & 62)
 
  
 _**Food**_
