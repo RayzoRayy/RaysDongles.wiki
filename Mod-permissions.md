@@ -1,0 +1,3 @@
+Feel free to use the mod in any modpacks. You are allowed to use it, you do _**NOT**_ need to ask for permission, in fact permission requests will result in a block. Please _**ONLY**_ use Curse Forge to download this mod, if you download this from _**ANYWHERE**_ else, I am not responsible for whatever happens, malware, virus, etc. Curse Forge is a trusted site for Minecraft mods, if you see this mod hosted elsewhere, please let me know if you can. You are _**NOT**_ allowed to make money off of this mod, or change anything for the mod without my permission. 
+
+_**ANY**_ modpack which has this mod in it, takes _**FULL**_ responsibility for user support queries. If there is a bug, please make sure it is with my mod first, then submit the issue to Curse Forge, or my github.
