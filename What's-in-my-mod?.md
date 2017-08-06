@@ -1,5 +1,7 @@
 Before reading the other items below, here is a video to show you what the mod has to offer. Keep in mind this video is a little outdated, so I still advise you to read the list, as it also offers information about items that the video does not, also new items that we're added into the mod, after the video are listed below.  [Mod Review](https://www.youtube.com/watch?v=OeI9crIgSr0)
 
+Credits go to Champion Ash5357 for the review, awesome tutorials on his channel, and an all around amazing guy for creating this mod review for me, and supporting my Twitch channel.
+
 
 I _**HIGHLY**_ recommend using [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei) to view the recipes for my mod as I will not be posting them on here, anytime soon.
 
