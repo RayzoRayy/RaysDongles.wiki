@@ -83,24 +83,62 @@ Nether Lapis Ore (Spawns between Y level 30 & 77) (Nether Spawn)
 
 Nether Redstone Ore (Spawns between Y level 30 & 62) (Nether Spawn)
 
- 
-_**Food**_
+
+_**Drinks**_
 
 Apple Juice
 
-Carrot Juice
-
 Black Coffee
 
+Carrot Juice
+
 Coffee 
+
+Lemonade
 
 Melon Juice
 
 Melon Slushie
 
-Pumpkin Juice
+Orange Juice
+
+_**Food**_
+
+Bacon
+
+Beef Jerky
+
+Chicken Nugget
+
+Corn
+
+Eggs
+
+Holy Bread (Craftable God Apple)
+
+Lemon
+
+Mixed Seeds
+
+Orange
+
+Raw Bacon (I would suggest cooking this first, or not, who am I to tell you what to do?)
+
+Raw Beef Slice (Maybe you should really cook this one this time)
 
 Roasted Apple
+
+Roasted Beetroot Seeds
+
+Roasted Melon Seeds
+
+Roasted Pumpkin Seeds
+
+Roasted Seeds
+
+Sugarcoated Lemon
+
+Sugarcoated Melon
 
 Toast
 
