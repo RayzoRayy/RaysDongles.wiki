@@ -1,27 +1,27 @@
 _**Armor**_
 
-Ruby Helmet
+Ruby Helmet (Durability:715)
 
-Ruby Chestplate
+Ruby Chestplate (Durability:1,040)
 
-Ruby Leggings
+Ruby Leggings (Durability:975)
 
-Ruby Boots
+Ruby Boots (Durability:845)
 
 Wearing full set of Ruby armor gives you Night Vision and Speed.
 
-Sapphire Helmet
 
-Sapphire Chestplate
+Sapphire Helmet (Durability:462)
 
-Sapphire Leggings
+Sapphire Chestplate (Durability:672)
 
-Sapphire Boots
+Sapphire Leggings (Durability:630)
+
+Sapphire Boots (Durability:546)
 
 Wearing the full set of Sapphire gives you Night Vision.
 
  
-
 Topaz Helmet (Unbreakable)
 
 Topaz Chestplate (Unbreakable)
@@ -33,7 +33,6 @@ Topaz Boots (Unbreakable)
 Wearing the full set of Topaz Armor gives Flight, as if you we're in creative mode, as well as Night Vision, Speed, and Fire Resistance.
 
  
-
 _**Blocks**_
 
 Blue Glowstone
@@ -79,7 +78,6 @@ Nether Lapis Ore
 Nether Redstone Ore
 
  
-
 _**Food**_
 
 Apple Juice
@@ -101,7 +99,6 @@ Roasted Apple
 Toast
 
  
-
 _**Items**_
 
 Blue Glowstone Dust
@@ -133,7 +130,6 @@ Ruby
 Topaz
 
  
-
 _**Tools**_
 
 Diamond Battleaxe (Durability: 1,561)
