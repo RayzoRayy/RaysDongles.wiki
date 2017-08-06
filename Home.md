@@ -19,5 +19,8 @@ _**Supported & Non Supported MC Versions**_
 
 Click [here](https://github.com/RedBullSlurpie/SlurpiesDongles/wiki/Currently-supported-versions) to see a list of currently supported, and non supported versions of Minecraft for my mod.
 
+_**Recipes**_
+
+_Coming soon_
 
 
