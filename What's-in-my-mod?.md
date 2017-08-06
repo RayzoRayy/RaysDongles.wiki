@@ -139,11 +139,17 @@ _**Tools**_
 Diamond Battleaxe (Durability: 1,561)
 
 Emerald Axe (Durability: 2,149)
+
 Emerald Battleaxe (Durability: 2,149)
+
 Emerald Hoe (Durability: 2,149)
+
 Emerald Paxel (Durability: 6,447)
+
 Emerald Pickaxe (Durability: 2,149)
+
 Emerald Shovel (Durability: 2,149)
+
 Emerald Sword (Durability: 2,149)
 
 Gold Battleaxe (Durability: 31)
@@ -153,29 +159,47 @@ Iron Battleaxe (Durability: 250)
 Mass Mining Pick( this is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores.) (Durability: 6,200)
 
  Sapphire Axe (Durability: 492)
+
 Sapphire Battleaxe (Durability: 492)
+
 Sapphire Hoe (Durability: 492)
+
 Sapphire Paxel (Durability: 1,476) 
+
 Sapphire Pickaxe (Durability: 492)
+
 Sapphire Shovel (Durability: 492)
+
 Sapphire Sword (Durability: 492)
 
 Ruby Axe (Durability: 721)
+
 Ruby Battleaxe (Durability: 721)
+
 Ruby Hoe (Durability: 721)
+
 Ruby Paxel (Durability: 2,163) 
+
 Ruby Pickaxe (Durability: 721)
+
 Ruby Shovel (Durability: 721)
+
 Ruby Sword (Durability: 721)
 
 Stone Battleaxe (Durability: 131)
 
 Topaz Axe (Unbreakable)
+
 Topaz Battleaxe (Unbreakable)
+
 Topaz Hoe (Unbreakable)
+
 Topaz Paxel (Unbreakable) 
+
 Topaz Pickaxe (Unbreakable)
+
 Topaz Shovel (Unbreakable)
+
 Topaz Sword (Unbreakable)
 
 Wooden Battleaxe (Durability: 59)
