@@ -1,10 +1,10 @@
 These are the current supported and non-supported versions of Minecraft, for my mod development.
 
-Supported
+_**Supported**_
 1. 1.12
 1. 1.12.1
 
-Not Supported
+_**Not Supported**_
 1. 1.11
 1. 1.10
 1. 1.9
