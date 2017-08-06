@@ -121,7 +121,9 @@ Purple Glowstone Dust
 
 Red Glowstone Dust
 
-Blender
+Blender (Crafting Grid only)
+
+Blender (Placeable version), Yes there is 2 blenders. One you can place, and the other you can use in the crafting grid, please refer to JEI for the recipes. As for the placeable blender, just take the crafting recipe without the other blender, and right click the blender you placed down to get the blended version of it. Example: Take an apple, and right click the blender to get Apple Juice.
 
 Knife
 
