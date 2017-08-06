@@ -1,3 +1,5 @@
+Before reading the other items below, here is a video to show you what the mod has to offer. Keep in mind this video is a little outdated, so I still advise you to read the list, as it also offers information about items that the video does not, also new items that we're added into the mod, after the video are listed below.  [Mod Review](https://www.youtube.com/watch?v=OeI9crIgSr0)
+
 _**Armor**_
 
 Ruby Helmet (Durability:715)
