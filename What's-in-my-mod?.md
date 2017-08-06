@@ -8,7 +8,7 @@ Ruby Leggings (Durability:975)
 
 Ruby Boots (Durability:845)
 
-Wearing full set of Ruby armor gives you Night Vision and Speed.
+Wearing _**full set**_ of Ruby armor gives you Night Vision and Speed.
 
 
 Sapphire Helmet (Durability:462)
@@ -19,7 +19,7 @@ Sapphire Leggings (Durability:630)
 
 Sapphire Boots (Durability:546)
 
-Wearing the full set of Sapphire gives you Night Vision.
+Wearing the _**full set**_ of Sapphire gives you Night Vision.
 
  
 Topaz Helmet (Unbreakable)
@@ -30,7 +30,7 @@ Topaz Leggings (Unbreakable)
 
 Topaz Boots (Unbreakable)
 
-Wearing the full set of Topaz Armor gives Flight, as if you we're in creative mode, as well as Night Vision, Speed, and Fire Resistance.
+Wearing the _**full set**_ of Topaz Armor gives Flight, as if you we're in creative mode, as well as Night Vision, Speed, and Fire Resistance.
 
  
 _**Blocks**_
