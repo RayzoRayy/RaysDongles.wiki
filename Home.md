@@ -11,6 +11,7 @@ Click [here](https://github.com/RedBullSlurpie/SlurpiesDongles/wiki/Contributors
 
 Click [here](https://github.com/RedBullSlurpie/SlurpiesDongles/wiki/Mod-permissions) to view mod permissions and other info.
 
+Click [here](https://github.com/RedBullSlurpie/SlurpiesDongles/wiki/Currently-supported-versions) to see a list of currently supported, and non supported versions of Minecraft for my mod.
 
 
 
