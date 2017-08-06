@@ -5,7 +5,11 @@ _**What my mod has to offer**_:
 
 This mod idea came to me after I thought about it for a bit. All of the things you see in this mod, are mostly things I wanted to see implemented into Minecraft. Then I realized that some of the things I was thinking of probably, most likely would never get added, so this mod came to life after that. I present to you, Slurpie's Dongles!
 
-Click [Here](https://github.com/RedBullSlurpie/SlurpiesDongles/wiki/What's-in-my-mod%3F) to see what is in my mod. I will do my best to keep this updated as often as I can remember to with new items that are added.
+Click [here](https://github.com/RedBullSlurpie/SlurpiesDongles/wiki/What's-in-my-mod%3F) to see what my mod has to offer. I will do my best to keep this updated as often as I can remember to with new items that are added.
+
+Click [here](https://github.com/RedBullSlurpie/SlurpiesDongles/wiki/Contributors) to view a list of contributors that have helped me with my mod in someway.
+
+Click [here](https://github.com/RedBullSlurpie/SlurpiesDongles/wiki/Mod-permissions) to view mod permissions and other info.
 
 
 
