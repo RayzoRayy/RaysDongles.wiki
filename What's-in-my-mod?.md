@@ -1,5 +1,7 @@
 Before reading the other items below, here is a video to show you what the mod has to offer. Keep in mind this video is a little outdated, so I still advise you to read the list, as it also offers information about items that the video does not, also new items that we're added into the mod, after the video are listed below.  [Mod Review](https://www.youtube.com/watch?v=OeI9crIgSr0)
 
+Here is a video that shows how to use the new placeable blender because it seems some people are confused as to how to use it. Click [here](https://www.youtube.com/watch?v=44cci4Kbb_E) to watch the video.
+
 Credits go to Champion Ash5357 for the review, awesome tutorials on his channel, and an all around amazing guy for creating this mod review for me, and supporting my [Twitch](https://www.twitch.tv/redbullslurpie) channel.
 
 
