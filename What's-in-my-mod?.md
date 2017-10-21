@@ -93,6 +93,16 @@ Nether Lapis Ore (Spawns between Y level 30 & 77) (Nether Spawn)
 Nether Redstone Ore (Spawns between Y level 30 & 62) (Nether Spawn)
 
 
+_**Defensive Stuff**_
+Enchanted Diamond Apple
+Enchanted Emerald Apple
+Enchanted Iron Apple
+Diamond Apple
+Emerald Apple
+Holy Bread
+Iron Apple
+
+
 _**Drinks**_
 
 Apple Juice
@@ -111,6 +121,7 @@ Melon Slushie
 
 Orange Juice
 
+
 _**Food**_
 
 Bacon
@@ -122,8 +133,6 @@ Chicken Nugget
 Corn
 
 Eggs
-
-Holy Bread (Craftable God Apple)
 
 Lemon
 
@@ -184,7 +193,6 @@ Ruby (Gem)
 
 Topaz (Gem)
 
- 
 _**Tools**_
 
 Diamond Battleaxe (Durability: 1,561)
