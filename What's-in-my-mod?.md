@@ -95,11 +95,17 @@ Nether Redstone Ore (Spawns between Y level 30 & 62) (Nether Spawn)
 
 _**Defensive Stuff**_
 Enchanted Diamond Apple
+
 Enchanted Emerald Apple
+
 Enchanted Iron Apple
+
 Diamond Apple
+
 Emerald Apple
+
 Holy Bread
+
 Iron Apple
 
 
