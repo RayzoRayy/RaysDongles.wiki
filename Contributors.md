@@ -9,7 +9,10 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 **Destroyer1914**: Thank you for re-creating many of my textures! You have been an amazing help to my mod, and will continue to be an amazing texture creator!
 
 
-**StuffTheChicken**: Thanks for teaching me how to code the basics & for help fixing things when needed.
+[**Hawkishness**](https://twitter.com/danielsonka_)
 
 
 **My Brother** for helping with some textures, and ideas.
+
+
+**StuffTheChicken**: Thanks for teaching me how to code the basics & for help fixing things when needed.
