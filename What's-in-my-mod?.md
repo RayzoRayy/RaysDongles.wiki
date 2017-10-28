@@ -17,7 +17,7 @@ Ruby Leggings (Durability:975)
 
 Ruby Boots (Durability:845)
 
-Wearing _**full set**_ of Ruby armor gives you Night Vision and Speed.
+Wearing _**full set**_ of Ruby armor gives you Speed.
 
 
 Sapphire Helmet (Durability:462)
@@ -39,7 +39,7 @@ Topaz Leggings (Unbreakable)
 
 Topaz Boots (Unbreakable)
 
-Wearing the _**full set**_ of Topaz Armor gives Flight, as if you we're in creative mode, as well as Night Vision, Speed, and Fire Resistance.
+Wearing the _**full set**_ of Topaz Armor gives you creative flight, & Strength.
 
  
 _**Blocks**_
@@ -91,6 +91,19 @@ Nether Iron Ore (Spawns between Y level 30 & 135) (Nether Spawn)
 Nether Lapis Ore (Spawns between Y level 30 & 77) (Nether Spawn)
 
 Nether Redstone Ore (Spawns between Y level 30 & 62) (Nether Spawn)
+
+_**Charms**_
+Fire Resistance Charm(Gives you infinite Fire Resistance)
+
+Night Vision Charm(Gives you infinite Night Vision)
+
+Regeneration Charm(Gives you infinite Regeneration)
+
+Speed Charm(Gives you infinite Speed)
+
+Strength Charm(Gives you infinite Strength)
+
+Water Breathing Charm(Gives you infinite Water Breathing)
 
 
 _**Defensive Stuff**_
