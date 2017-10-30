@@ -21,6 +21,6 @@ Click [here](https://github.com/RedBullSlurpie/SlurpiesDongles/wiki/Currently-su
 
 _**Recipes**_
 
-_Coming soon_
+Use [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei) to see the recipes in game.
 
 
