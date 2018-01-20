@@ -93,6 +93,7 @@ Nether Lapis Ore (Spawns between Y level 30 & 77) (Nether Spawn)
 Nether Redstone Ore (Spawns between Y level 30 & 62) (Nether Spawn)
 
 _**Charms**_
+
 Fire Resistance Charm(Gives you infinite Fire Resistance)
 
 Night Vision Charm(Gives you infinite Night Vision)
@@ -107,6 +108,7 @@ Water Breathing Charm(Gives you infinite Water Breathing)
 
 
 _**Defensive Stuff**_
+
 Enchanted Diamond Apple
 
 Enchanted Emerald Apple
