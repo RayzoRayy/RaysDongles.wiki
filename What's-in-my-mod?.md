@@ -5,44 +5,46 @@ Here is a video that shows how to use the new placeable blender because it seems
 Credits go to Champion Ash5357 for the review, awesome tutorials on his channel, and an all around amazing guy for creating this mod review for me, and supporting my [Twitch](https://www.twitch.tv/redbullslurpie) channel.
 
 
-I _**HIGHLY**_ recommend using [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei) to view the recipes for my mod as I will not be posting them on here, anytime soon.
+I _**HIGHLY**_ recommend using [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei) to view the recipes for my mod as there is a lot of recipes.
 
 _**Armor**_
 
-Ruby Helmet (Durability:715)
+Amazonite armor
 
-Ruby Chestplate (Durability:1,040)
+Amethyst armor
 
-Ruby Leggings (Durability:975)
+Peridot armor
 
-Ruby Boots (Durability:845)
+Ruby armor
 
-Wearing _**full set**_ of Ruby armor gives you Speed.
+Wearing _**full set**_ of Ruby armor gives you speed.
 
 
-Sapphire Helmet (Durability:462)
+Sapphire armor
 
-Sapphire Chestplate (Durability:672)
-
-Sapphire Leggings (Durability:630)
-
-Sapphire Boots (Durability:546)
-
-Wearing the _**full set**_ of Sapphire gives you Night Vision.
+Wearing the _**full set**_ of Sapphire armor gives you night vision.
 
  
-Topaz Helmet (Unbreakable)
+Topaz armor (un-breakable)
 
-Topaz Chestplate (Unbreakable)
-
-Topaz Leggings (Unbreakable)
-
-Topaz Boots (Unbreakable)
-
-Wearing the _**full set**_ of Topaz Armor gives you creative flight, & Strength.
+Wearing the _**full set**_ of Topaz armor gives you creative flight, & strength.
 
  
 _**Blocks**_
+
+Blue Bricks
+
+Cyan Bricks
+
+Green Bricks
+
+Orange Bricks
+
+Purple Bricks
+
+Rainbow Bricks
+
+Yellow Bricks
 
 Blue Glowstone
 
@@ -58,25 +60,41 @@ Purple Glowstone
 
 Red Glowstone
 
-Lignite Ore (Spawns between Y level 1 & 32) (Over World Spawn)
+Block of Amazonite
+
+Block of Amethyst
+
+Block of Hardened Topaz
+
+Block of Lignite
+
+Block of Peridot
+
+Block of Ruby
+
+Block of Sapphire
+
+Block of Topaz
 
 Reinforced Obsidian
-
-Ruby Block
-
-Ruby Ore (Spawns between Y level 1 & 32) (Over World Spawn)
-
-Sapphire Block
-
-Sapphire Ore (Spawns between Y level 1 & 48) (Over World Spawn)
-
-Topaz Block
-
-Topaz Ore (Spawns between Y level 1 & 16) (Over World Spawn)
 
 Lemon Bush (Spawns between Y level 60 & 90) (Over World Spawn)
 
 Orange Bush (Spawns between Y level 60 & 90) (Over World Spawn)
+
+Amazonite Ore (Spawns between Y level 1 & 26) (Over World Spawn)
+
+Amethyst Ore (Spawns between Y level 1 & 32) (Over World Spawn)
+
+Lignite Ore (Spawns between Y level 1 & 32) (Over World Spawn)
+
+Peridot Ore (Spawns between Y level 1 and 48) (Over World Spawn)
+
+Ruby Ore (Spawns between Y level 1 & 32) (Over World Spawn)
+
+Sapphire Ore (Spawns between Y level 1 & 48) (Over World Spawn)
+
+Topaz Ore (Spawns between Y level 1 & 16) (Over World Spawn)
 
 Nether Coal Ore (Spawns between Y level 30 & 145) (Nether Spawn)
 
@@ -128,6 +146,8 @@ _**Drinks**_
 
 Apple Juice
 
+Apple Slushee
+
 Black Coffee
 
 Carrot Juice
@@ -138,28 +158,50 @@ Lemonade
 
 Melon Juice
 
-Melon Slushie
+Melon Slushee
 
 Orange Juice
+
+Orange Slushee
+
+Strawberry Juice
+
+Strawberry Slushee
 
 
 _**Food**_
 
+Apple Slice
+
 Bacon
+
+Baked Potato Wedge
 
 Beef Jerky
 
+Carrot Stick
+
 Chicken Nugget
 
-Corn
+Chicken Sandwich
+
+Chicken & Pork Sandwich (Big sandwich, heals all hunger, but takes longer to eat)
+
+Chicken & Steak Sandwich (Big sandwich, heals all hunger, but takes longer to eat)
+
+Corn & Corn Seeds (get the seeds from grass)
 
 Eggs
 
-Lemon
+Lemon (can be planted and grown as is)
+
+Melon Slice
 
 Mixed Seeds
 
-Orange
+Orange (can be planted and grown as is)
+
+Potato Wedge
 
 Raw Bacon (I would suggest cooking this first, or not, who am I to tell you what to do?)
 
@@ -171,13 +213,29 @@ Roasted Beetroot Seeds
 
 Roasted Melon Seeds
 
+Roasted Mushroom
+
 Roasted Pumpkin Seeds
 
+Roasted Red Mushroom
+
 Roasted Seeds
+
+Steamed Carrot
+
+Steamed Carrot Stick
+
+Strawberry & Strawberry seeds (get the seeds from grass)
+
+Sugar Coated Apple
 
 Sugarcoated Lemon
 
 Sugarcoated Melon
+
+Sugar Coated Orange
+
+Sugar Coated Strawberry
 
 Toast
 
@@ -198,88 +256,54 @@ Purple Glowstone Dust
 
 Red Glowstone Dust
 
+Blacksmith Repair Kit (Repairs items durability slowly that are in your inventory)
+
 Blender (Crafting Grid only)
 
 Blender (Placeable version), Yes there is 2 blenders. One you can place, and the other you can use in the crafting grid, please refer to JEI for the recipes. As for the placeable blender, just take the crafting recipe without the other blender, and right click the blender you placed down to get the blended version of it. Example: Take an apple, and right click the blender to get Apple Juice.
 
-Knife (Used to get them precious Chicken Nuggets)
+Hammer
 
-Topaz Handle (End game item basically for crafting end game stuff in my mod)
+Hot Water
+
+Knife (Used to get them precious Chicken Nuggets and other items in my mod)
 
 Time Staff(Only in the 1.9+ versions, will fast forward time when right clicked in your hand. Day to Night, and vice versa. 1.12+ Has a new GUI  Screen with menus)
 
-Sapphire (Gem)
+Topaz Handle (End game item basically for crafting end game stuff in my mod)
 
-Ruby (Gem)
+VMP Upgrade
 
-Topaz (Gem)
+Amazonite (gem)
+
+Amethyst (gem)
+
+Peridot(gem)
+
+Sapphire (gem)
+
+Ruby (gem)
+
+Topaz (gem)
 
 _**Tools**_
 
-Diamond Battleaxe (Durability: 1,561)
+Diamond Battleaxe
 
-Emerald Axe (Durability: 2,149)
+Emerald tool set
 
-Emerald Battleaxe (Durability: 2,149)
+Gold Battleaxe
 
-Emerald Hoe (Durability: 2,149)
+Iron Battleaxe
 
-Emerald Paxel (Durability: 6,447)
+Mass Mining Pick( this is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores.) (Durability: 9,100)
 
-Emerald Pickaxe (Durability: 2,149)
+ Sapphire tool set
 
-Emerald Shovel (Durability: 2,149)
+Ruby tool set
 
-Emerald Sword (Durability: 2,149)
+Stone Battleaxe
 
-Gold Battleaxe (Durability: 31)
+Topaz tool set (un-breakable)
 
-Iron Battleaxe (Durability: 250)
-
-Mass Mining Pick( this is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores.) (Durability: 6,200)
-
- Sapphire Axe (Durability: 492)
-
-Sapphire Battleaxe (Durability: 492)
-
-Sapphire Hoe (Durability: 492)
-
-Sapphire Paxel (Durability: 1,476) 
-
-Sapphire Pickaxe (Durability: 492)
-
-Sapphire Shovel (Durability: 492)
-
-Sapphire Sword (Durability: 492)
-
-Ruby Axe (Durability: 721)
-
-Ruby Battleaxe (Durability: 721)
-
-Ruby Hoe (Durability: 721)
-
-Ruby Paxel (Durability: 2,163) 
-
-Ruby Pickaxe (Durability: 721)
-
-Ruby Shovel (Durability: 721)
-
-Ruby Sword (Durability: 721)
-
-Stone Battleaxe (Durability: 131)
-
-Topaz Axe (Unbreakable)
-
-Topaz Battleaxe (Unbreakable)
-
-Topaz Hoe (Unbreakable)
-
-Topaz Paxel (Unbreakable) 
-
-Topaz Pickaxe (Unbreakable)
-
-Topaz Shovel (Unbreakable)
-
-Topaz Sword (Unbreakable)
-
-Wooden Battleaxe (Durability: 59)
+Wooden Battleaxe
