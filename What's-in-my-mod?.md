@@ -80,7 +80,7 @@ Amazonite Ore (Spawns between Y level 1 & 26) (Over World Spawn)
 
 Amethyst Ore (Spawns between Y level 1 & 32) (Over World Spawn)
 
-Lignite Ore (Spawns between Y level 1 & 32) (Over World Spawn)
+Lignite Ore (Spawns between Y level 1 & 32) (Over World Spawn) (Not available in 1.13.2+)
 
 Peridot Ore (Spawns between Y level 1 and 48) (Over World Spawn)
 
@@ -88,21 +88,21 @@ Ruby Ore (Spawns between Y level 1 & 32) (Over World Spawn)
 
 Sapphire Ore (Spawns between Y level 1 & 48) (Over World Spawn)
 
-Topaz Ore (Spawns between Y level 1 & 16) (Over World Spawn)
+Topaz Ore (Spawns between Y level 1 & 16) (Over World Spawn) (in 1.13.2+ Topaz Ore can be found from Y level 1 & 20)
 
-Nether Coal Ore (Spawns between Y level 30 & 145) (Nether Spawn)
+Nether Coal Ore (Spawns between Y level 30 & 145) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Diamond Ore (Spawns between Y level 30 & 75) (Nether Spawn)
+Nether Diamond Ore (Spawns between Y level 30 & 75) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Emerald Ore (Spawns between Y level 30 & 45) (Nether Spawn)
+Nether Emerald Ore (Spawns between Y level 30 & 45) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Gold Ore (Spawns between Y level 30 & 85) (Nether Spawn)
+Nether Gold Ore (Spawns between Y level 30 & 85) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Iron Ore (Spawns between Y level 30 & 135) (Nether Spawn)
+Nether Iron Ore (Spawns between Y level 30 & 135) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Lapis Ore (Spawns between Y level 30 & 77) (Nether Spawn)
+Nether Lapis Ore (Spawns between Y level 30 & 77) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Redstone Ore (Spawns between Y level 30 & 62) (Nether Spawn)
+Nether Redstone Ore (Spawns between Y level 30 & 62) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
 _**Charms**_
 
