@@ -250,7 +250,7 @@ Purple Glowstone Dust
 
 Red Glowstone Dust
 
-Blacksmith Repair Kit (Repairs items durability slowly that are in your inventory) (Not available in 1.13.2+)
+Blacksmith Repair Kit (Not available in 1.13.2+) (Repairs items durability slowly that are in your inventory)
 
 Blender (Crafting Grid only)
 
@@ -262,7 +262,7 @@ Hot Water
 
 Knife (Used to get them precious Chicken Nuggets and other items in my mod)
 
-Time Staff(Only in the 1.9+ versions, will fast forward time when right clicked in your hand. Day to Night, and vice versa. 1.12+ Has a new GUI  Screen with menus) (Not available in 1.13.2+)
+Time Staff(Only in the 1.9+ versions, (Not available in 1.13.2+) will fast forward time when right clicked in your hand. Day to Night, and vice versa. 1.12+ Has a new GUI  Screen with menus)
 
 Topaz Handle (End game item basically for crafting end game stuff in my mod)
 
