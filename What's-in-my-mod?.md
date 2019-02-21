@@ -17,14 +17,8 @@ Peridot armor
 
 Ruby armor
 
-Wearing _**full set**_ of Ruby armor gives you speed.
-
-
 Sapphire armor
 
-Wearing the _**full set**_ of Sapphire armor gives you night vision.
-
- 
 Topaz armor (un-breakable)
 
 Wearing the _**full set**_ of Topaz armor gives you creative flight, & strength.
