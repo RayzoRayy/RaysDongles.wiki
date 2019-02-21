@@ -72,9 +72,9 @@ Block of Topaz
 
 Reinforced Obsidian
 
-Lemon Bush (Spawns between Y level 60 & 90) (Over World Spawn)
+Lemon Bush (Spawns between Y level 60 & 90) (Over World Spawn) (Not available in 1.13.2+)
 
-Orange Bush (Spawns between Y level 60 & 90) (Over World Spawn)
+Orange Bush (Spawns between Y level 60 & 90) (Over World Spawn) (Not available in 1.13.2+)
 
 Amazonite Ore (Spawns between Y level 1 & 26) (Over World Spawn)
 
@@ -183,17 +183,17 @@ Chicken & Pork Sandwich (Big sandwich, heals all hunger, but takes longer to eat
 
 Chicken & Steak Sandwich (Big sandwich, heals all hunger, but takes longer to eat)
 
-Corn & Corn Seeds (get the seeds from grass)
+Corn & Corn Seeds (get the seeds from breaking grass)
 
 Eggs
 
-Lemon (can be planted and grown as is)
+Lemon (can be planted and grown as is) (in 1.13.2+ Lemons can be found from breaking grass)
 
 Melon Slice
 
 Mixed Seeds
 
-Orange (can be planted and grown as is)
+Orange (can be planted and grown similar to a carrot) (in 1.13.2+ Oranges can be found from breaking grass)
 
 Potato Wedge
 
@@ -219,7 +219,7 @@ Steamed Carrot
 
 Steamed Carrot Stick
 
-Strawberry & Strawberry seeds (get the seeds from grass)
+Strawberry & Strawberry seeds (get the seeds from breaking grass)
 
 Sugar Coated Apple
 
@@ -250,19 +250,19 @@ Purple Glowstone Dust
 
 Red Glowstone Dust
 
-Blacksmith Repair Kit (Repairs items durability slowly that are in your inventory)
+Blacksmith Repair Kit (Repairs items durability slowly that are in your inventory) (Not available in 1.13.2+)
 
 Blender (Crafting Grid only)
 
-Blender (Placeable version), Yes there is 2 blenders. One you can place, and the other you can use in the crafting grid, please refer to JEI for the recipes. As for the placeable blender, just take the crafting recipe without the other blender, and right click the blender you placed down to get the blended version of it. Example: Take an apple, and right click the blender to get Apple Juice.
+Blender (Placeable version) (Not available in 1.13.2+), Yes there is 2 blenders. One you can place, and the other you can use in the crafting grid, please refer to JEI for the recipes. As for the placeable blender, just take the crafting recipe without the other blender, and right click the blender you placed down to get the blended version of it. Example: Take an apple, and right click the blender to get Apple Juice.
 
-Hammer
+Hammer (Not available in 1.13.2+)
 
 Hot Water
 
 Knife (Used to get them precious Chicken Nuggets and other items in my mod)
 
-Time Staff(Only in the 1.9+ versions, will fast forward time when right clicked in your hand. Day to Night, and vice versa. 1.12+ Has a new GUI  Screen with menus)
+Time Staff(Only in the 1.9+ versions, will fast forward time when right clicked in your hand. Day to Night, and vice versa. 1.12+ Has a new GUI  Screen with menus) (Not available in 1.13.2+)
 
 Topaz Handle (End game item basically for crafting end game stuff in my mod)
 
