@@ -21,7 +21,7 @@ Sapphire armor
 
 Topaz armor (un-breakable)
 
-Wearing the _**full set**_ of Topaz armor gives you creative flight, & strength.
+Wearing the _**full set**_ of Topaz armor gives you creative flight, & absorption .
 
  
 _**Blocks**_
