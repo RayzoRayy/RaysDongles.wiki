@@ -4,6 +4,7 @@ _**Supported**_
 1. 1.12
 1. 1.12.1
 1. 1.12.2
+1. 1.13.2
 
 _**Not Supported Anymore**_
 1. 1.11
