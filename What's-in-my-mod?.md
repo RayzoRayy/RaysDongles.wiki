@@ -72,9 +72,9 @@ Block of Topaz
 
 Reinforced Obsidian
 
-Lemon Bush (Spawns between Y level 60 & 90) (Over World Spawn) (Not available in 1.13.2+)
+Lemon Bush (Spawns between Y level 60 & 90) (Over World Spawn) (Not available in 1.13.2+, instead Lemons come from breaking grass now)
 
-Orange Bush (Spawns between Y level 60 & 90) (Over World Spawn) (Not available in 1.13.2+)
+Orange Bush (Spawns between Y level 60 & 90) (Over World Spawn) (Not available in 1.13.2+, instead Oranges come from breaking grass now)
 
 Amazonite Ore (Spawns between Y level 1 & 26) (Over World Spawn)
 
