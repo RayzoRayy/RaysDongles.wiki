@@ -1,3 +1,3 @@
 Feel free to use the mod in any modpacks. You are allowed to use it, you do _**NOT**_ need to ask for permission. Permission requests will be ignored. Please _**ONLY**_ use Curse Forge to download this mod, if you download this from _**ANYWHERE**_ else, I am not responsible for whatever happens, malware, virus, etc. Curse Forge is a trusted site for Minecraft mods.
 
-_**ANY**_ modpack which has this mod in it, takes _**FULL**_ responsibility for user support queries. If there is a bug, please make sure it is with my mod first, then submit the issue to Curse Forge, or my github.
+_**ANY**_ modpack which has this mod in it, takes _**FULL**_ responsibility for user support queries. If there is a bug, please make sure it is with my mod first, then submit the issue by clicking on issues above this page, or from the Slurpie's Dongles Curse Forge page.
