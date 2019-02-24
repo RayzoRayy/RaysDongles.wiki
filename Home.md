@@ -1,4 +1,4 @@
-Welcome to the Slurpie's Dongles wiki! Here you can find information about the mod. This Wiki is a work in progress, I am only one person, so please don't expect it to be fantastic just yet.
+Welcome to the Slurpie's Dongles wiki! Here you can find information about the mod.
 
 _**What my mod has to offer**_:
 
