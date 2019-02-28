@@ -6,7 +6,7 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 **[ChampionAsh5357](https://www.youtube.com/user/ChampionAsh5357)**: Thanks for having awesome tutorials on YouTube, and for the amazing mod review!
 
 
-**[Destroyer1914](https://minecraft.curseforge.com/members/destroyer1914)**: Thank you for re-creating many of my textures! You have been an amazing help to my mod, and will continue to be an amazing texture creator!
+**[Destroyer1914](https://minecraft.curseforge.com/members/destroyer1914)**: Thank you for re-creating many of my textures! You have been an amazing help to my mod!
 
 
 [**Hawkishness**](https://twitter.com/danielsonka_) Thank you for helping with some of the textures!
