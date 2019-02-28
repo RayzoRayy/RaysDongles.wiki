@@ -3,7 +3,7 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 **ArticDestiny**: Thank you for helping me with some of the textures!
 
 
-**[ChampionAsh5357](https://www.youtube.com/user/ChampionAsh5357)**: Thanks for having awesome tutorials on YouTube, and for the amazing mod review!
+**[ChampionAsh5357](https://www.youtube.com/user/ChampionAsh5357)**: Thanks for having awesome tutorials on YouTube, & for the amazing mod review!
 
 
 **[Destroyer1914](https://minecraft.curseforge.com/members/destroyer1914)**: Thank you for re-creating many of my textures! You have been an amazing help to my mod!
@@ -12,7 +12,7 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 [**Hawkishness**](https://twitter.com/danielsonka_) Thank you for helping with some of the textures!
 
 
-**My Brother** for helping with some textures, and ideas.
+**My Brother** for helping with some textures, & ideas!
 
 
 **[StuffTheChicken](https://minecraft.curseforge.com/members/StuffTheChicken)**: Thanks for helping me learn Java & for helping fix things when needed.
