@@ -3,7 +3,7 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 **ArticDestiny**: Thank you for helping me with some of the textures!
 
 
-**ChampionAsh5357**: Thanks for having awesome tutorials on YouTube, and for the amazing mod review!
+**[https://www.youtube.com/user/ChampionAsh5357](ChampionAsh5357)**: Thanks for having awesome tutorials on YouTube, and for the amazing mod review!
 
 
 **Destroyer1914**: Thank you for re-creating many of my textures! You have been an amazing help to my mod, and will continue to be an amazing texture creator!
