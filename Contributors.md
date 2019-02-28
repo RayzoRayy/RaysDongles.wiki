@@ -15,4 +15,4 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 **My Brother** for helping with some textures, and ideas.
 
 
-**[StuffTheChicken](https://minecraft.curseforge.com/members/StuffTheChicken)**: Thanks for teaching me how to code the basics & for help fixing things when needed.
+**[StuffTheChicken](https://minecraft.curseforge.com/members/StuffTheChicken)**: Thanks for helping me learn Java & for helping fix things when needed.
