@@ -193,7 +193,7 @@ Melon Slice
 
 Mixed Seeds
 
-Orange (can be planted and grown similar to a carrot) (in 1.13.2+ Oranges can be found from breaking grass)
+Orange (can be planted and grown as is) (in 1.13.2+ Oranges can be found from breaking grass)
 
 Potato Wedge
 
