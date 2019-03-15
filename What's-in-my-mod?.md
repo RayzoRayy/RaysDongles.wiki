@@ -1,8 +1,8 @@
-Before reading the other items below, here is a video to show you what the mod has to offer. Keep in mind this video is a little outdated, so I still advise you to read the list, as it also offers information about items that the video does not, also new items that we're added into the mod, after the video are listed below.  [Mod Review](https://www.youtube.com/watch?v=OeI9crIgSr0)
+Before reading the other items below, here is a video to show you what the mod has to offer. Keep in mind this video is a little outdated, so I still advise you to read the list, as it also offers information about items that the video does not. Also new items that we're added into the mod after the video are listed below.  [Mod Review](https://www.youtube.com/watch?v=OeI9crIgSr0)
 
 Here is a video that shows how to use the new placeable blender because it seems some people are confused as to how to use it. Click [here](https://www.youtube.com/watch?v=44cci4Kbb_E) to watch the video.
 
-Credits go to Champion Ash5357 for the review, awesome tutorials on his channel, and an all around amazing guy for creating this mod review for me, and supporting my [Twitch](https://www.twitch.tv/redbullslurpie) channel.
+Credits go to Champion Ash5357 for the review. Awesome tutorials on his channel, and an all around amazing guy for creating this mod review for me, as well as supporting my [Twitch](https://www.twitch.tv/redbullslurpie) channel.
 
 
 I _**HIGHLY**_ recommend using [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei) to view the recipes for my mod as there is a lot of recipes. 1.13.2 use [REI](https://minecraft.curseforge.com/projects/roughly-enough-items) for viewing recipes.
@@ -21,7 +21,7 @@ Sapphire armor
 
 Topaz armor (un-breakable)
 
-Wearing the _**full set**_ of Topaz armor gives you creative flight, & absorption
+Wearing the _**full set**_ of Topaz armor gives you creative flight & absorption
 
  
 _**Blocks**_
@@ -72,51 +72,51 @@ Block of Topaz
 
 Reinforced Obsidian
 
-Lemon Bush (Spawns between Y level 60 & 90) (Over World Spawn) (Not available in 1.13.2+, instead Lemons come from breaking grass now)
+Lemon Bush (Spawns between Y level 60 & 90) (Overworld spawn) (Not available in 1.13.2+, instead Lemons come from breaking grass now)
 
-Orange Bush (Spawns between Y level 60 & 90) (Over World Spawn) (Not available in 1.13.2+, instead Oranges come from breaking grass now)
+Orange Bush (Spawns between Y level 60 & 90) (Overworld spawn) (Not available in 1.13.2+, instead Oranges come from breaking grass now)
 
-Amazonite Ore (Spawns between Y level 1 & 26) (Over World Spawn)
+Amazonite Ore (Spawns between Y level 1 & 26) (Overworld spawn)
 
-Amethyst Ore (Spawns between Y level 1 & 32) (Over World Spawn)
+Amethyst Ore (Spawns between Y level 1 & 32) (Overworld spawn)
 
-Lignite Ore (Spawns between Y level 1 & 32) (Over World Spawn) (Not available in 1.13.2+)
+Lignite Ore (Spawns between Y level 1 & 32) (Overworld spawn) (Not available in 1.13.2+)
 
-Peridot Ore (Spawns between Y level 1 and 48) (Over World Spawn)
+Peridot Ore (Spawns between Y level 1 and 48) (Overworld spawn)
 
-Ruby Ore (Spawns between Y level 1 & 32) (Over World Spawn)
+Ruby Ore (Spawns between Y level 1 & 32) (Overworld spawn)
 
-Sapphire Ore (Spawns between Y level 1 & 48) (Over World Spawn)
+Sapphire Ore (Spawns between Y level 1 & 48) (Overworld spawn)
 
-Topaz Ore (Spawns between Y level 1 & 16) (Over World Spawn) (in 1.13.2+ Topaz Ore can be found from Y level 1 & 20)
+Topaz Ore (Spawns between Y level 1 & 16) (Overworld spawn) (in 1.13.2+ Topaz Ore can be found from Y level 1 & 20)
 
-Nether Coal Ore (Spawns between Y level 30 & 145) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
+Nether Coal Ore (Spawns between Y level 30 & 145) (Nether spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Diamond Ore (Spawns between Y level 30 & 75) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
+Nether Diamond Ore (Spawns between Y level 30 & 75) (Nether spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Emerald Ore (Spawns between Y level 30 & 45) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
+Nether Emerald Ore (Spawns between Y level 30 & 45) (Nether spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Gold Ore (Spawns between Y level 30 & 85) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
+Nether Gold Ore (Spawns between Y level 30 & 85) (Nether spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Iron Ore (Spawns between Y level 30 & 135) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
+Nether Iron Ore (Spawns between Y level 30 & 135) (Nether spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Lapis Ore (Spawns between Y level 30 & 77) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
+Nether Lapis Ore (Spawns between Y level 30 & 77) (Nether spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
-Nether Redstone Ore (Spawns between Y level 30 & 62) (Nether Spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
+Nether Redstone Ore (Spawns between Y level 30 & 62) (Nether spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
 _**Charms**_
 
-Fire Resistance Charm(Gives you infinite Fire Resistance)
+Fire Resistance Charm(Gives you infinite fire resistance)
 
-Night Vision Charm(Gives you infinite Night Vision)
+Night Vision Charm(Gives you infinite night vision)
 
-Regeneration Charm(Gives you infinite Regeneration)
+Regeneration Charm(Gives you infinite regeneration)
 
-Speed Charm(Gives you infinite Speed)
+Speed Charm(Gives you infinite speed)
 
-Strength Charm(Gives you infinite Strength)
+Strength Charm(Gives you infinite strength)
 
-Water Breathing Charm(Gives you infinite Water Breathing)
+Water Breathing Charm(Gives you infinite water breathing)
 
 
 _**Defensive Stuff**_
@@ -183,17 +183,17 @@ Chicken & Pork Sandwich (Big sandwich, heals all hunger, but takes longer to eat
 
 Chicken & Steak Sandwich (Big sandwich, heals all hunger, but takes longer to eat)
 
-Corn & Corn Seeds (get the seeds from breaking grass)
+Corn & Corn Seeds (Get the seeds from breaking grass)
 
 Eggs
 
-Lemon (can be planted and grown as is) (in 1.13.2+ Lemons can be found from breaking grass)
+Lemon (Can be planted and grown as is) (in 1.13.2+ Lemons can be found from breaking grass)
 
 Melon Slice
 
 Mixed Seeds
 
-Orange (can be planted and grown as is) (in 1.13.2+ Oranges can be found from breaking grass)
+Orange (Can be planted and grown as is) (In 1.13.2+ Oranges can be found from breaking grass)
 
 Potato Wedge
 
@@ -219,7 +219,7 @@ Steamed Carrot
 
 Steamed Carrot Stick
 
-Strawberry & Strawberry seeds (get the seeds from breaking grass)
+Strawberry & Strawberry seeds (Get the seeds from breaking grass)
 
 Sugar Coated Apple
 
@@ -254,7 +254,7 @@ Blacksmith Repair Kit (Not available in 1.13.2+) (Repairs items durability slowl
 
 Blender (Crafting Grid only)
 
-Blender (Placeable version) (Not available in 1.13.2+), Yes there is 2 blenders. One you can place, and the other you can use in the crafting grid, please refer to JEI for the recipes. As for the placeable blender, just take the crafting recipe without the other blender, and right click the blender you placed down to get the blended version of it. Example: Take an apple, and right click the blender to get Apple Juice.
+Blender (Placeable version) (Not available in 1.13.2+), Yes there is 2 blenders. One you can place, and the other you can use in the crafting grid, please refer to JEI, (REI if in 1.13.2) for the recipes. As for the placeable blender, just take the food from the crafting recipe and right click the blender you placed down to get the blended version of it. Example: take an apple, and right click the blender to get Apple Juice.
 
 Hammer (Not available in 1.13.2+)
 
@@ -262,9 +262,9 @@ Hot Water
 
 Knife (Used to get them precious Chicken Nuggets and other items in my mod)
 
-Time Staff(Only in the 1.9+ versions, (Not available in 1.13.2+) will fast forward time when right clicked in your hand. Day to Night, and vice versa. 1.12.x Has a new GUI  Screen with menus)
+Time Staff(Only in the 1.9+ versions, (Not available in 1.13.2+) will fast forward time when right clicked in your hand, day to night, and vice versa. 1.12.x has a new GUI screen with menus for selecting the time you want)
 
-Topaz Handle (End game item basically for crafting end game stuff in my mod)
+Topaz Handle (End game item used instead of sticks to craft the Topaz tier tools since they are un-breakable)
 
 VMP Upgrade
 
@@ -290,9 +290,9 @@ Gold Battleaxe
 
 Iron Battleaxe
 
-Mass Mining Pick( this is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores.) (Durability: 9,100)
+Mass Mining Pick(This is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores) (Durability: 9,100)
 
- Sapphire tool set
+Sapphire tool set
 
 Ruby tool set
 
