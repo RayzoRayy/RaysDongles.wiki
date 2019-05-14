@@ -11,7 +11,7 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 
 [**Hawkishness**](https://twitter.com/danielsonka_) Thank you for helping with some of the textures!
 
-[**MrAmericanMike**](https://minecraft.curseforge.com/members/MrAmericanMike) Thanks for helping with some Java code, and translating my mods language file to Espanol!
+[**MrAmericanMike**](https://minecraft.curseforge.com/members/MrAmericanMike) Thanks for helping with some Java code, and translating my mods language file to Espanol! Link to his [Twitter](https://twitter.com/MrAmericanMike)
 
 
 **My Brother** for helping with some textures, & ideas!
