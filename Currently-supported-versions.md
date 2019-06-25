@@ -2,7 +2,7 @@ These are the current supported and non-supported versions of Minecraft, for my 
 
 _**Supported**_
 1. 1.12.X
-1. 1.14.2
+1. 1.14.3
 
 _**Not Supported Anymore**_
 1. 1.13.X
