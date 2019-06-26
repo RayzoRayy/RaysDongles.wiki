@@ -19,4 +19,4 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 [**StalDev**](https://minecraft.curseforge.com/members/staldev) Thank you for helping me with some bits of code for 1.14.2! Specifically the World Gen
 
 
-**[StuffTheChicken](https://minecraft.curseforge.com/members/StuffTheChicken)**: Thanks for helping me with some Java code and fixing certain bugs!
+**[StuffTheChicken](https://www.curseforge.com/members/twiistsgaming/projects)**: Thanks for helping me with some Java code and fixing certain bugs!
