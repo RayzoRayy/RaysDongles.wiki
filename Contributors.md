@@ -16,6 +16,8 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 
 **My Brother** for helping with some textures, & ideas!
 
+[**Neurodr0me**](https://www.curseforge.com/members/neurodr0me/projects) Credit for the code for Hammers/Lumer Axes
+
 [**StalDev**](https://minecraft.curseforge.com/members/staldev) Thank you for helping me with some bits of code for 1.14.2! Specifically the World Gen
 
 
