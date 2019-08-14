@@ -142,7 +142,7 @@ Diamond Apple
 
 Emerald Apple
 
-Holy Bread
+Holy Bread(Craftable Notch Apple)
 
 Iron Apple
 
