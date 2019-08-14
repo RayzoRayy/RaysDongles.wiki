@@ -1,4 +1,4 @@
-Before reading the other items below, here is a video to show you what the mod has to offer. Keep in mind this video is a little outdated, so I still advise you to read the list, as it also offers information about items that the video does not. Also new items that we're added into the mod after the video are listed below.  [Mod Review](https://www.youtube.com/watch?v=OeI9crIgSr0)
+Before reading the other items below, here is a video to show you what the mod has to offer. Keep in mind this video is a little outdated, so I still advise you to read the list, as it also offers information about items that the video does not. Also the new items that we're added into the mod after the video was made are listed below.  [Mod Review](https://www.youtube.com/watch?v=OeI9crIgSr0)
 
 Here is a video that shows how to use the new placeable blender because it seems some people are confused as to how to use it. Click [here](https://www.youtube.com/watch?v=44cci4Kbb_E) to watch the video.
 
@@ -76,19 +76,19 @@ Lemon Bush (Spawns between Y level 60 & 90) (Overworld spawn) (Not available in 
 
 Orange Bush (Spawns between Y level 60 & 90) (Overworld spawn) (Not available in 1.13.2+, instead Oranges come from breaking grass now)
 
-Amazonite Ore (Spawns between Y level 1 & 26) (Overworld spawn)
+Amazonite Ore (Spawns between Y level 1 & 32) (Overworld spawn)
 
 Amethyst Ore (Spawns between Y level 1 & 32) (Overworld spawn)
 
 Lignite Ore (Spawns between Y level 1 & 32) (Overworld spawn) (Not available in 1.13.2+)
 
-Peridot Ore (Spawns between Y level 1 and 48) (Overworld spawn)
+Peridot Ore (Spawns between Y level 1 and 128) (Overworld spawn)
 
-Ruby Ore (Spawns between Y level 1 & 32) (Overworld spawn)
+Ruby Ore (Spawns between Y level 1 & 48) (Overworld spawn)
 
-Sapphire Ore (Spawns between Y level 1 & 48) (Overworld spawn)
+Sapphire Ore (Spawns between Y level 1 & 128) (Overworld spawn)
 
-Topaz Ore (Spawns between Y level 1 & 16) (Overworld spawn) (in 1.13.2+ Topaz Ore can be found from Y level 1 & 20)
+Topaz Ore (Spawns between Y level 1 & 16) (Overworld spawn) (in 1.13.2+ Topaz Ore can be found from Y level 1 & 28)
 
 Nether Coal Ore (Spawns between Y level 30 & 145) (Nether spawn) (in 1.13.2+ the ores can be found at any level in the Nether)
 
@@ -106,17 +106,27 @@ Nether Redstone Ore (Spawns between Y level 30 & 62) (Nether spawn) (in 1.13.2+ 
 
 _**Charms**_
 
-Fire Resistance Charm(Gives you infinite fire resistance)
+Absorption Charm(Gives you Absorption)
 
-Night Vision Charm(Gives you infinite night vision)
+Absorption Charm Tier 2(Gives you better Absorption)
 
-Regeneration Charm(Gives you infinite regeneration)
+Fire Resistance Charm(Gives you fire resistance)
 
-Speed Charm(Gives you infinite speed)
+Night Vision Charm(Gives you night vision)
 
-Strength Charm(Gives you infinite strength)
+Regeneration Charm(Gives you health regeneration)
 
-Water Breathing Charm(Gives you infinite water breathing)
+Regeneration Charm Tier 2(Gives you better health regeneration)
+
+Speed Charm(Gives you speed)
+
+Speed Charm Tier 2(Gives you better speed)
+
+Strength Charm(Gives you strength)
+
+Strength Charm Tier 2(Gives you better Strength)
+
+Water Breathing Charm(Gives you water breathing)
 
 
 _**Defensive Stuff**_
@@ -142,11 +152,11 @@ Apple Juice
 
 Apple Slushee
 
-Black Coffee
+Black Coffee(Removed in 1.13.2+)
 
 Carrot Juice
 
-Coffee 
+Coffee(Removed in 1.13.2+)
 
 Lemonade
 
@@ -199,7 +209,7 @@ Potato Wedge
 
 Raw Bacon (I would suggest cooking this first, or not, who am I to tell you what to do?)
 
-Raw Beef Slice (Maybe you should really cook this one this time)
+Raw Beef Slice (Maybe you should really cook this one)
 
 Roasted Apple
 
@@ -258,7 +268,7 @@ Blender (Placeable version) (Not available in 1.13.2+), Yes there is 2 blenders.
 
 Hammer (Not available in 1.13.2+)
 
-Hot Water
+Hot Water(Removed in 1.13.2+)
 
 Knife (Used to get them precious Chicken Nuggets and other items in my mod)
 
@@ -266,7 +276,9 @@ Time Staff(Only in the 1.9+ versions, (Not available in 1.13.2+) will fast forwa
 
 Topaz Handle (End game item used instead of sticks to craft the Topaz tier tools since they are un-breakable)
 
-VMP Upgrade
+VMP Upgrade(Used to make the Mass Mining Pick)
+
+VMH Upgrade(Used to make the Mass Mining Hammer)
 
 Amazonite (gem)
 
@@ -284,13 +296,21 @@ _**Tools**_
 
 Diamond Battleaxe
 
+Diamond Hammer(Only in 1.14.4+)
+
 Emerald tool set
 
 Gold Battleaxe
 
+Gold Hammer(Only in 1.14.4+)
+
 Iron Battleaxe
 
-Mass Mining Pick(This is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores) (Durability: 9,100)
+Iron Hammer(Only in 1.14.4+)
+
+Mass Mining Pick(This is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores)
+
+Mass Mining Hammer(Only in 1.14.4+)
 
 Sapphire tool set
 
@@ -298,6 +318,12 @@ Ruby tool set
 
 Stone Battleaxe
 
+Stone Hammer(Only in 1.14.4+)
+
 Topaz tool set (un-breakable)
 
+Withered tool set (un-breakable)
+
 Wooden Battleaxe
+
+Wooden Hammer(Only in 1.14.4+)
