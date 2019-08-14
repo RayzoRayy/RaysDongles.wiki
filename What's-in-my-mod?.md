@@ -5,8 +5,7 @@ Here is a video that shows how to use the new placeable blender because it seems
 Credits go to Champion Ash5357 for the review. Awesome tutorials on his channel, and an all around amazing guy for creating this mod review for me, as well as supporting my [Twitch](https://www.twitch.tv/redbullslurpie) channel.
 
 
-I _**HIGHLY**_ recommend using [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei) to view the recipes for my mod as there is a lot of recipes. 1.13.2 use [REI](https://minecraft.curseforge.com/projects/roughly-enough-items) for viewing recipes.
-
+I _**HIGHLY**_ recommend using [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei) to view the recipes for my mod as there is a lot of recipes.
 _**Armor**_
 
 Amazonite armor
