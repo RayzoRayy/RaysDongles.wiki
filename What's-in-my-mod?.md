@@ -21,7 +21,8 @@ Sapphire armor
 
 Topaz armor (un-breakable)
 
-Wearing the _**full set**_ of Topaz armor gives you creative flight & absorption
+Withered armor (un-breakable)
+Wearing the **_FULL_** set of Withered armor allows you to fly by double tapping space bar
 
  
 _**Blocks**_
