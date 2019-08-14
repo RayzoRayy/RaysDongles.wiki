@@ -6,6 +6,7 @@ Credits go to Champion Ash5357 for the review. Awesome tutorials on his channel,
 
 
 I _**HIGHLY**_ recommend using [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei) to view the recipes for my mod as there is a lot of recipes.
+
 _**Armor**_
 
 Amazonite armor
