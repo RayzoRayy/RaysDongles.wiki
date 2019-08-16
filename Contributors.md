@@ -8,7 +8,7 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 
 **[Destroyer1914](https://minecraft.curseforge.com/members/destroyer1914)**: Thank you for re-creating many of my textures! You have been an amazing help to my mod!
 
-[**Hawkishness**](https://www.curseforge.com/members/enemeez1/projects) Thank you for helping with some code!
+[**Enemeez1**](https://www.curseforge.com/members/enemeez1/projects) Thank you for helping with some code!
 
 
 [**Hawkishness**](https://twitter.com/danielsonka_) Thank you for helping with some of the textures!
