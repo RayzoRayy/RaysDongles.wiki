@@ -1,4 +1,4 @@
-These are the current supported and non-supported versions of Minecraft, for my mod development. I usually try and keep with the latest version of MC that Forge seems to be leaning towards. If my mod doesn't have any issues in an older version, then I am dropping support for it and moving onto a newer, more modern version of Minecraft. 
+These are the current supported and non-supported versions of Minecraft, for my mod development. I usually try and keep with the latest version of MC that Forge seems to be leaning towards. I will NOT be fixing any issues in un-supported versions of Minecraft for my mod. I will only be supporting my mod for the most modern version of Minecraft, usually the latest that Forge is available for.
 
 _**Supported**_
 1. 1.19.2
