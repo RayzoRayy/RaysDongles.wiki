@@ -42,7 +42,7 @@ Purple Glowstone
 
 Red Glowstone
 
-Block of Amethyst
+Block of Amethyst(Removed in 1.19.2)
 
 Block of Ruby
 
@@ -50,7 +50,7 @@ Block of Topaz
 
 Reinforced Obsidian
 
-Amethyst Ore (Spawns between Y level 1 & 32) (Overworld spawn)
+Amethyst Ore (Spawns between Y level 1 & 32) (Overworld spawn) (Removed in 1.19.2 because Minecraft now has Amethyst)
 
 Ruby Ore (Spawns between Y level 1 & 48) (Overworld spawn)
 
@@ -131,6 +131,8 @@ Baked Potato Wedge
 
 Beef Jerky
 
+Cabbage(Can be planted and grown as is) (1.13, Get the Cabbage from breaking grass, 1.19.2+ get the Cabbage from Wild Crops)
+
 Carrot Stick
 
 Chicken Nugget
@@ -141,17 +143,19 @@ Chicken & Pork Sandwich (Big sandwich, heals all hunger, but takes longer to eat
 
 Chicken & Steak Sandwich (Big sandwich, heals all hunger, but takes longer to eat)
 
-Corn & Corn Seeds (Get the seeds from breaking grass)
+Corn & Corn Seeds (1.13, Get the seeds from breaking grass, 1.19.2+ get the seeds from Wild Crops)
 
 Eggs
 
 Lemon (Can be planted and grown as is) (in 1.13.2+ Lemons can be found from breaking grass)
+& in 1.19.2+ Lemons can be found from breaking my Wild Crops grass that spawns around the world
 
 Melon Slice
 
 Mixed Seeds
 
 Orange (Can be planted and grown as is) (In 1.13.2+ Oranges can be found from breaking grass)
+& in 1.19.2+ Oranges can be found from breaking my Wild Crops grass that spawns around the world
 
 Potato Wedge
 
@@ -177,7 +181,7 @@ Steamed Carrot
 
 Steamed Carrot Stick
 
-Strawberry & Strawberry seeds (Get the seeds from breaking grass)
+Strawberry & Strawberry seeds (1.13, Get the seeds from breaking grass, 1.19.2+ get the seeds from Wild Crops)
 
 Sugar Coated Apple
 
@@ -190,6 +194,8 @@ Sugar Coated Orange
 Sugar Coated Strawberry
 
 Toast
+
+Tomato(Can be planted and grown as is) (1.13, Get the Tomato from breaking grass, 1.19.2+ get the Tomato from Wild Crops)
 
  
 _**Items**_
@@ -222,7 +228,7 @@ VMP Upgrade(Used to make the Mass Mining Pick)
 
 VMH Upgrade(Used to make the Mass Mining Hammer)
 
-Amethyst (gem)
+Amethyst (gem) (Removed in 1.19.x)
 
 Ruby (gem)
 
