@@ -12,7 +12,7 @@ Items- done
 
 Gems- done
 
-Ores- need to port
+Ores- 50% ported
 
 Tools- done (No hammers or excavators available in Fabric version for now)
 
