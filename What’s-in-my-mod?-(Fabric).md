@@ -1,4 +1,4 @@
-Fabric version is not yet released. Use this page to track my port status. 
+Beta version of Fabric has been released and is available on Curse Forge under Ray's Dongles.
 
 Armor- done
 
