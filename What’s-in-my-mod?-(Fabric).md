@@ -1,6 +1,6 @@
 Beta version of Fabric has been released and is available on Curse Forge under Ray's Dongles.
 
-NOT all items from Forge have been ported over. Fabric is more of a "Ray's Dongles" lite version. No hammers or excavators. There is also no placeable blender block, but the crafting grid style blender for making drinks is available.
+Contains pretty much all items and features from the Forge version except the placeable Blender. 
 
 Armor- done
 
@@ -16,6 +16,6 @@ Gems- done
 
 Ores- done
 
-Tools- done (No hammers or excavators available in Fabric version for now)
+Tools- done
 
 
