@@ -1,5 +1,7 @@
 I _**HIGHLY**_ recommend using [JEI](https://minecraft.curseforge.com/projects/just-enough-items-jei) to view the recipes for my mod as there is a lot of recipes.
 
+This page **ONLY** contains information on my current supported Minecraft mod versions which can be found [here](https://github.com/RayzoRayy/RaysDongles/wiki/Currently-supported-versions)
+
 _**Armor**_
 
 Ruby armor (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
