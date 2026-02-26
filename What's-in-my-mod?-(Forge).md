@@ -2,59 +2,51 @@ I _**HIGHLY**_ recommend using [JEI](https://minecraft.curseforge.com/projects/j
 
 _**Armor**_
 
-Amethyst armor
+Ruby armor (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Ruby armor
+Topaz armor (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Topaz armor
-
-Withered armor (un-breakable)
+Withered armor (un-breakable) - (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 Wearing the **_FULL_** set of Withered armor allows you to fly by double tapping space bar
 
  
 _**Blocks**_
 
-Blue Bricks
+Blue Bricks (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Cyan Bricks
+Cyan Bricks (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Green Bricks
+Green Bricks (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Orange Bricks
+Orange Bricks (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Purple Bricks
+Purple Bricks (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Rainbow Bricks
+Rainbow Bricks (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Yellow Bricks
+Yellow Bricks (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Blue Glowstone
+Blue Glowstone (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Gray Glowstone
+Gray Glowstone (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Green Glowstone
+Green Glowstone (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Orange Glowstone
+Orange Glowstone (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Pink Glowstone
+Pink Glowstone (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Purple Glowstone
+Purple Glowstone (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Red Glowstone
+Red Glowstone (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Block of Amethyst(Removed in 1.19.2)
+Block of Ruby (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Block of Ruby
+Block of Topaz (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Block of Topaz
+Ruby Ore (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Reinforced Obsidian
-
-Amethyst Ore (Spawns between Y level 1 & 32) (Overworld spawn) (Removed in 1.19.2 because Minecraft now has Amethyst)
-
-Ruby Ore (Spawns between Y level 1 & 48) (Overworld spawn)
-
-Topaz Ore (Spawns between Y level 1 & 16) (Overworld spawn) (in 1.13.2+ Topaz Ore can be found from Y level 1 & 28)
+Topaz Ore (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
 _**Charms**_
 
@@ -100,6 +92,8 @@ Iron Apple
 
 _**Drinks**_
 
+ALL of these drinks can be acquired from the Blender, place blender into world and put an item in the input to receive the drink
+
 Apple Juice
 
 Apple Slushee
@@ -123,7 +117,7 @@ Strawberry Slushee
 
 _**Food**_
 
-Apple Slice
+Apple Slice (Can be acquired from the Cutting Board)
 
 Bacon
 
@@ -131,11 +125,9 @@ Baked Potato Wedge
 
 Beef Jerky
 
-Cabbage(Can be planted and grown as is) (1.13, Get the Cabbage from breaking grass, 1.19.2+ get the Cabbage from Wild Crops)
+Carrot Stick (Can be acquired from the Cutting Board)
 
-Carrot Stick
-
-Chicken Nugget
+Chicken Nugget (Can be acquired from the Cutting Board)
 
 Chicken Sandwich
 
@@ -143,25 +135,23 @@ Chicken & Pork Sandwich (Big sandwich, heals all hunger, but takes longer to eat
 
 Chicken & Steak Sandwich (Big sandwich, heals all hunger, but takes longer to eat)
 
-Corn & Corn Seeds (1.13, Get the seeds from breaking grass, 1.19.2+ get the seeds from Wild Crops)
+Corn & Corn Seeds (Found in wild crops)
 
 Eggs
 
-Lemon (Can be planted and grown as is) (in 1.13.2+ Lemons can be found from breaking grass)
-& in 1.19.2+ Lemons can be found from breaking my Wild Crops grass that spawns around the world
+Lemon (Can be found as a bush around the world, ONLY plantable on dirt and grass blocks, also grows faster with light nearby)
 
-Melon Slice
+Melon Wedge (Can be acquired from the Cutting Board)
 
 Mixed Seeds
 
-Orange (Can be planted and grown as is) (In 1.13.2+ Oranges can be found from breaking grass)
-& in 1.19.2+ Oranges can be found from breaking my Wild Crops grass that spawns around the world
+Orange (Can be found as a bush around the world, ONLY plantable on dirt and grass blocks, also grows faster with light nearby)
 
-Potato Wedge
+Potato Wedge (Can be acquired from the Cutting Board)
 
-Raw Bacon (I would suggest cooking this first, or not, who am I to tell you what to do?)
+Raw Bacon 
 
-Raw Beef Slice (Maybe you should really cook this one)
+Raw Beef Slice 
 
 Roasted Apple
 
@@ -181,7 +171,7 @@ Steamed Carrot
 
 Steamed Carrot Stick
 
-Strawberry & Strawberry seeds (1.13, Get the seeds from breaking grass, 1.19.2+ get the seeds from Wild Crops)
+Strawberry & Strawberry seeds (Can be acquired from wild crops)
 
 Sugar Coated Apple
 
@@ -195,75 +185,53 @@ Sugar Coated Strawberry
 
 Toast
 
-Tomato(Can be planted and grown as is) (1.13, Get the Tomato from breaking grass, 1.19.2+ get the Tomato from Wild Crops)
-
  
 _**Items**_
 
-Blue Glowstone Dust
+Blue Glowstone Dust (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Gray Glowstone Dust
+Gray Glowstone Dust (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Green Glowstone Dust
+Green Glowstone Dust (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Orange Glowstone Dust
+Orange Glowstone Dust (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Pink Glowstone Dust
+Pink Glowstone Dust (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Purple Glowstone Dust
+Purple Glowstone Dust (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Red Glowstone Dust
+Red Glowstone Dust (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Blender (Crafting Grid only)
+Blender (Placeable with GUI)
 
-Blender (Placeable version) (Not available in 1.13.2+), Yes there is 2 blenders. One you can place, and the other you can use in the crafting grid, please refer to JEI, (REI if in 1.13.2) for the recipes. As for the placeable blender, just take the food from the crafting recipe and right click the blender you placed down to get the blended version of it. Example: take an apple, and right click the blender to get Apple Juice.
-
-Hot Water(Removed in 1.13.2+)
-
-Knife (Used to get them precious Chicken Nuggets and other items in my mod)
-
-Time Staff(Only in the 1.9+ versions, (Not available in 1.13.2+) will fast forward time when right clicked in your hand, day to night, and vice versa. 1.12.x has a new GUI screen with menus for selecting the time you want)
+Knife
 
 VMP Upgrade(Used to make the Mass Mining Pick)
 
 VMH Upgrade(Used to make the Mass Mining Hammer)
 
-Amethyst (gem) (Removed in 1.19.x)
+Ruby (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
-Ruby (gem)
-
-Topaz (gem)
+Topaz (This is now apart of Ray's Materials which can be used along side Ray's Dongles)
 
 _**Tools**_
 
-Diamond Battleaxe
+Diamond Hammer
 
-Diamond Hammer(Only in 1.14.4+)
+Gold Hammer
 
-Emerald tool set
-
-Gold Battleaxe
-
-Gold Hammer(Only in 1.14.4+)
-
-Iron Battleaxe
-
-Iron Hammer(Only in 1.14.4+)
+Iron Hammer
 
 Mass Mining Pick(This is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores)
 
-Mass Mining Hammer(Only in 1.14.4+)
+Mass Mining Hammer
 
-Ruby tool set
+Ruby tool set (will be present IF Ray's Materials is installed)
 
-Stone Battleaxe
+Stone Hammer
 
-Stone Hammer(Only in 1.14.4+)
-
-Topaz tool set
+Topaz tool set (Will be present IF Ray's Materials is installed)
 
 Withered tool set (un-breakable)
 
-Wooden Battleaxe
-
-Wooden Hammer(Only in 1.14.4+)
+Wooden Hammer
