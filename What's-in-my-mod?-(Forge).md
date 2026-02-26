@@ -216,22 +216,44 @@ Topaz (This is now apart of Ray's Materials which can be used along side Ray's D
 
 _**Tools**_
 
+Diamond Excavator
+
 Diamond Hammer
+
+Diamond Paxel (A pickaxe, axe, & shovel all in 1 including axe, shovel, and hoe functions)
+
+Gold Excavator
 
 Gold Hammer
 
+Gold Paxel (A pickaxe, axe, & shovel all in 1 including axe, shovel, and hoe functions)
+
+Iron Excavator
+
 Iron Hammer
 
-Mass Mining Pick(This is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores)
+Iron Paxel (A pickaxe, axe, & shovel all in 1 including axe, shovel, and hoe functions)
+
+Mass Mining Excavator
 
 Mass Mining Hammer
 
+Mass Mining Pick(This is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores)
+
 Ruby tool set (will be present IF Ray's Materials is installed)
 
+Stone Excavator
+
 Stone Hammer
+
+Stone Paxel (A pickaxe, axe, & shovel all in 1 including axe, shovel, and hoe functions)
 
 Topaz tool set (Will be present IF Ray's Materials is installed)
 
 Withered tool set (un-breakable)
 
+Wooden Excavator
+
 Wooden Hammer
+
+Wooden Paxel (A pickaxe, axe, & shovel all in 1 including axe, shovel, and hoe functions)
