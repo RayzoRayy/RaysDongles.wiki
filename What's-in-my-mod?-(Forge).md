@@ -50,27 +50,27 @@ Topaz Ore (This is now apart of Ray's Materials which can be used along side Ray
 
 _**Charms**_
 
-Absorption Charm(Gives you Absorption)
+Absorption Charm (Gives you Absorption)
 
-Absorption Charm Tier 2(Gives you better Absorption)
+Absorption Charm Tier 2 (Gives you better Absorption)
 
-Fire Resistance Charm(Gives you fire resistance)
+Fire Resistance Charm (Gives you fire resistance)
 
-Night Vision Charm(Gives you night vision)
+Night Vision Charm (Gives you night vision)
 
-Regeneration Charm(Gives you health regeneration)
+Regeneration Charm (Gives you health regeneration)
 
-Regeneration Charm Tier 2(Gives you better health regeneration)
+Regeneration Charm Tier 2 (Gives you better health regeneration)
 
-Speed Charm(Gives you speed)
+Speed Charm (Gives you speed)
 
-Speed Charm Tier 2(Gives you better speed)
+Speed Charm Tier 2 (Gives you better speed)
 
-Strength Charm(Gives you strength)
+Strength Charm (Gives you strength)
 
-Strength Charm Tier 2(Gives you better Strength)
+Strength Charm Tier 2 (Gives you better Strength)
 
-Water Breathing Charm(Gives you water breathing)
+Water Breathing Charm (Gives you water breathing)
 
 
 _**Defensive Stuff**_
