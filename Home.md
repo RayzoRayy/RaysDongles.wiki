@@ -5,7 +5,7 @@ _**What my mod has to offer**_:
 
 This mod idea came to me after I thought about it for a bit. All of the things you see in this mod, are mostly things I wanted to see implemented into Minecraft. Then I realized that some of the things I was thinking of would never be in Vanilla, so this mod came to life after that. I present to you, Ray's Dongles!
 
-Click [here](https://github.com/RedBullSlurpie/SlurpiesDongles/wiki/What's-in-my-mod%3F) to see what my mod has to offer. I will do my best to keep this updated as often as I can remember to with new items that are added.
+Click [here](https://github.com/RayzoRayy/RaysDongles/wiki/What's-in-my-mod%3F-Forge-&-Fabric) to see what my mod has to offer. I will do my best to keep this updated as often as I can remember to with new items that are added.
 
 _**Contributors**_
 
