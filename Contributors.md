@@ -28,3 +28,5 @@ Here is a list of all the people that have contributed to my mod. Thank you all 
 
 
 **[TwiistsGaming](https://www.curseforge.com/members/twiistsgaming/projects)**: Thanks for helping me with some Java code and fixing certain bugs!
+
+**[VampirezBae]** Huge thank you for creating some textures for my mod, and re-creating some of my older initial ones from the early days!
