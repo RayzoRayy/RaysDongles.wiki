@@ -240,7 +240,7 @@ Mass Mining Excavator
 
 Mass Mining Hammer
 
-Mass Mining Pick(This is a pickaxe meant to be used with the mod [VeinMiner](https://minecraft.curseforge.com/projects/veinminer) it's mainly used by most people for strictly vein mining stone for ease of finding ores)
+Mass Mining Pick(This is a pickaxe meant to be used with the mod veinminer it's mainly used by most people for strictly vein mining stone for ease of finding ores)
 
 Ruby tool set (will be present IF Ray's Materials is installed)
 
